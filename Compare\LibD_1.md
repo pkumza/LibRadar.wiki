@@ -70,3 +70,43 @@ Lcom/zenlife/
 ## Discussion
 
 com/zenlife should not be a library.
+
+## APP 3:/Volumes/banana/apks/com.vg.CarTransporterParkingExtended.apk
+
+```
+LibRadar:
+Lorg/fmod
+Lcom/google/android/gms
+Lcom/google/ads
+Lcom/sec/android/iap
+Lcom/unity3d
+Lcom/unity3d/ads
+Lcom/neatplug/u3d/plugins
+Lcom/outlinegames
+Lcom/android/vending
+Lcom/amazon/device/iap
+Lcom/nuance
+Landroid/support
+Landroid/support/v4
+Lcom/neatplug/u3d
+--------
+LibD:
+Lcom/amazon/device
+Lcom/applifier/impact
+Lcom/nuance/nmdp
+Lcom/vg/CarTransporterParkingExtended
+Lcom/outlinegames/unibillAmazon
+Lcom/nuance/nmsp
+Lcom/unity3d/ads
+Lcom/google/firebase
+Lcom/outlinegames/unibill
+Lcom/google/android
+Lcom/android/vending
+Lcom/neatplug/u3d
+Landroid/support/annotation
+Lcom/unity3d/player
+Lorg/fmod
+Lcom/sec/android
+========
+
+```
