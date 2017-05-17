@@ -1,6 +1,6 @@
-# 应用 air.air.com.devgameapp.F1CookingGame.apk
+# APP: air.air.com.devgameapp.F1CookingGame.apk
 
-## LibRadar的结果
+## LibRadar's result
 
 ```
 Lcom/google/android/gms
@@ -12,7 +12,7 @@ Lcom/adobe/fre
 Lcom/milkmangames
 ```
 
-## LibD的结果
+## LibD's result
 
 ```
 Landroid/support/v7/
@@ -26,6 +26,6 @@ Lc/m/x/
 Lcom/milkmangames/extensions/
 ```
 
-## 讨论
-com/google、air/air/com、c/m/x 看起来都应当是误报。
-整个应用的包名都是air.air.com.*，则air.air.com肯定是应用开发者写的代码。
+## Discussion
+com/google、air/air/com、c/m/x are probably not libraries。
+Since the APK's package name is air.air.com.*, air.air.com should be the app developer's code.
