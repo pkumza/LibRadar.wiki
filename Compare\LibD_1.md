@@ -29,3 +29,44 @@ Lcom/milkmangames/extensions/
 ## Discussion
 com/google、air/air/com、c/m/x are probably not libraries。
 Since the APK's package name is air.air.com.*, air.air.com should be the app developer's code.
+
+# APP: com.zenlife.apk
+
+## LibRadar
+
+```
+Landroid/support
+Landroid/support/v4
+Lorg/json
+Lcom/loopj
+Lcom/badlogic
+Lcom/google/ads
+Lcom/android/vending
+Lcom/esotericsoftware
+Lcom/doodlemobile/gamecenter
+Lcom/flurry/android
+Lcom/facebook
+```
+
+## LibD
+
+```
+Lorg/json/simple/
+Lcom/doodlemobile/gamecenter/
+Lcom/esotericsoftware/tablelayout/
+Lcom/doodleapp/animation/
+Lcom/doodlemobile/des/
+Lcom/flurry/android/
+Lcom/badlogic/gdx/
+Lcom/doodleapp/doodleutils/
+Lcom/google/ads/
+Lcom/android/vending/
+Lcom/loopj/android/
+Lcom/facebook/
+Lorg/freyja/libgdx/
+Lcom/zenlife/
+```
+
+## Discussion
+
+com/zenlife should not be a library.
