@@ -1,3 +1,7 @@
+The result of LibD seems like a code bundle for the second stage to exam.
+However, I've tried 30 as threshold, it could only found a few libraries.
+com/google , com/baidu, etc. are still taken as libraries, that's not right.
+
 # APP: air.air.com.devgameapp.F1CookingGame.apk
 
 ## LibRadar's result
